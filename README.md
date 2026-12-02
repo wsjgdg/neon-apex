@@ -1,6 +1,11 @@
 # Neon Apex
 
-A pseudo-3D arcade racer for the browser. No engine, no images, no dependencies: the road, the
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/wsjgdg/neon-apex/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/wsjgdg/neon-apex/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+An entry in [make.fun](https://make.fun)'s [“Make the best racing game” bounty](https://make.fun/bounty/best-racing-game-20261202-2000):
+a pseudo-3D arcade racer for the browser. No engine, no images, no dependencies — the road, the
 coast, the palms and the cars are drawn with the Canvas 2D API, and the whole game is eight small
 ES modules that a browser loads straight from disk.
 
