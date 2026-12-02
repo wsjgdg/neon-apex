@@ -501,25 +501,27 @@ function drawPlayerCar(ctx, cx, baseY, tilt, state) {
   ctx.fill();
 
   // rear screen: dark glass, a sliver of sky across its top
-  const glass = ctx.createLinearGradient(0, -h * 0.94, 0, -h * 0.66);
-  glass.addColorStop(0, 'rgba(96, 226, 255, 0.85)');
-  glass.addColorStop(0.22, 'rgba(30, 60, 110, 0.95)');
+  const glass = ctx.createLinearGradient(0, -h * 0.96, 0, -h * 0.66);
+  glass.addColorStop(0, 'rgba(150, 240, 255, 0.9)');
+  glass.addColorStop(0.18, 'rgba(34, 66, 120, 0.96)');
   glass.addColorStop(1, 'rgba(10, 6, 22, 0.98)');
   ctx.fillStyle = glass;
   ctx.beginPath();
   ctx.moveTo(-w * 0.3, -h * 0.66);
   ctx.lineTo(w * 0.3, -h * 0.66);
-  ctx.lineTo(w * 0.24, -h * 0.9);
-  ctx.lineTo(-w * 0.24, -h * 0.9);
+  ctx.quadraticCurveTo(w * 0.26, -h * 0.93, w * 0.2, -h * 0.955);
+  ctx.lineTo(-w * 0.2, -h * 0.955);
+  ctx.quadraticCurveTo(-w * 0.26, -h * 0.93, -w * 0.3, -h * 0.66);
   ctx.closePath();
   ctx.fill();
 
-  // roof
-  ctx.fillStyle = '#251750';
-  roundRect(ctx, -w * 0.25, -h * 0.955, w * 0.5, h * 0.06, 2);
-  ctx.fill();
-  ctx.fillStyle = 'rgba(200, 214, 255, 0.18)';
-  ctx.fillRect(-w * 0.25, -h * 0.955, w * 0.5, Math.max(0.8, h * 0.008));
+  // the roof line, a highlight rather than a separate piece
+  ctx.strokeStyle = 'rgba(206, 222, 255, 0.5)';
+  ctx.lineWidth = Math.max(1, h * 0.012);
+  ctx.beginPath();
+  ctx.moveTo(-w * 0.2, -h * 0.955);
+  ctx.lineTo(w * 0.2, -h * 0.955);
+  ctx.stroke();
 
   // ducktail lip along the rear deck: a spoiler that cannot float away
   const lip = ctx.createLinearGradient(-w * 0.36, 0, w * 0.36, 0);
